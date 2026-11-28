@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — RECON ATLAS</title>
+  <meta name="description" content="What RECON ATLAS is, how status badges work, sources, and legal limits." />
+  <link rel="canonical" href="https://abbieymatthews030-star.github.io/recon-atlas/about.html" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="nav" id="nav">
+    <a class="nav-brand" href="index.html">
+      <span class="mark" aria-hidden="true">RA</span>
+      <strong>RECON ATLAS</strong>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle>Menu</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="kit.html">Core kit</a>
+      <a href="about.html" class="on">About</a>
+    </nav>
+  </header>
+
+  <article class="page prose">
+    <p class="kicker">Directory notes</p>
+    <h1>ABOUT</h1>
+    <p>RECON ATLAS is a public website of OSINT, reconnaissance, and search resources. It is modeled on <a href="https://osintframework.com">OSINT Framework</a>, with a larger CLI/GitHub set and install commands on click. Unverified and abandoned projects stay listed so old playbooks still resolve.</p>
+
+    <h2>Status badges</h2>
+    <p class="legend">
+      <span><i></i> verified — known project, typical install</span>
+      <span><i class="u"></i> unverified — not checked end-to-end, forks drift</span>
+      <span><i class="a"></i> abandoned — widely reported dead or unmaintained</span>
+    </p>
+    <p>Verified means “this is the usual public project and install path,” not “we ran it today on your OS.”</p>
+
+    <h2>What is in scope</h2>
+    <p>Username, email, phone, people search, social, domain/DNS, subdomains, internet scan engines, archives, documents, images, GEOINT, companies, public records, breach lookup services, paste indexes, onion search engines, threat-intel lookups, metadata, RF/cell maps, blockchain explorers, extensions, guides, and OSINT distros.</p>
+    <p>The site does not ship exploits, malware, phishing kits, or attack payloads.</p>
+
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://github.com/jivoi/awesome-osint">jivoi/awesome-osint</a></li>
+      <li><a href="https://github.com/lockfale/OSINT-Framework">lockfale/OSINT-Framework</a></li>
+      <li><a href="https://github.com/rawfilejson/awesome-osint-arsenal">awesome-osint-arsenal</a></li>
+      <li>ProjectDiscovery docs, Kali information-gathering packages, IntelTechniques, Bellingcat toolkit</li>
+    </ul>
+
+    <h2>Legal</h2>
+    <p>Use only on identities and systems you are authorized to investigate. Search-engine automation and third-party scrapers can violate terms of service even when the data is public. You are responsible for how you use the tools linked here.</p>
+
+    <h2>Local copy</h2>
+    <p>Clone <a href="https://github.com/abbieymatthews030-star/recon-atlas">the GitHub repo</a> and open <code>index.html</code>, or run <code>python -m http.server 8765</code> in the folder. Rebuild the catalog with <code>python data/build_catalog.py</code>.</p>
+  </article>
+
+  <footer class="site-foot">
+    <div>No warranty. Verify before use.</div>
+    <div><a href="index.html">Home</a></div>
+  </footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

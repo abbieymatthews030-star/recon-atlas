@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Core kit — RECON ATLAS</title>
+  <meta name="description" content="One-script starter install for Sherlock, Maigret, Amass, ProjectDiscovery, SpiderFoot, recon-ng, and reconFTW." />
+  <link rel="canonical" href="https://abbieymatthews030-star.github.io/recon-atlas/kit.html" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="nav" id="nav">
+    <a class="nav-brand" href="index.html">
+      <span class="mark" aria-hidden="true">RA</span>
+      <strong>RECON ATLAS</strong>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle>Menu</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="kit.html" class="on">Core kit</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <article class="page">
+    <p class="kicker">Starter stack</p>
+    <h1>CORE KIT</h1>
+    <div class="prose">
+      <p>One paste for Debian, Kali, Ubuntu, or Windows WSL2. It installs a practical recon set. It does not exploit anything. Read each repo before you run it, and only point tools at targets you are allowed to investigate.</p>
+      <p><button class="btn" type="button" id="copy-kit">Copy script</button> <a class="btn-ghost" href="atlas.html#tool=core-recon-kit">Open in atlas</a></p>
+    </div>
+    <div class="block">
+      <header><span>bash / WSL</span><button type="button" id="copy-kit-2">copy</button></header>
+      <pre id="kit-pre">Loading…</pre>
+    </div>
+    <div class="prose">
+      <h2>What it installs</h2>
+      <ul>
+        <li>pipx tools: Sherlock, Maigret, holehe, h8mail, theHarvester, Instaloader, social-analyzer</li>
+        <li>Go tools: Amass, ProjectDiscovery pdtm suite, gau, waybackurls, assetfinder, ffuf</li>
+        <li>Git clones: SpiderFoot, recon-ng, reconFTW</li>
+      </ul>
+      <h2>Windows</h2>
+      <p>Install Git, Python, Go, and Nmap with winget, then run the kit inside WSL2. Native Windows ports exist for some tools; the kit assumes a Unix shell.</p>
+    </div>
+  </article>
+
+  <footer class="site-foot">
+    <div>Review every installer. Authorized use only.</div>
+    <div><a href="atlas.html">Back to atlas</a></div>
+  </footer>
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="data/tools.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>

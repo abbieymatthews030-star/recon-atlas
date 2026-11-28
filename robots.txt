@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abbieymatthews030-star.github.io/recon-atlas/sitemap.xml

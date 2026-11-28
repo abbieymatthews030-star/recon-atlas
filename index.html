@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RECON ATLAS — OSINT and recon directory</title>
+  <meta name="description" content="Public website of reconnaissance, OSINT, and search tools. Click a GitHub tool for install commands. Includes unverified and abandoned projects." />
+  <link rel="canonical" href="https://abbieymatthews030-star.github.io/recon-atlas/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RECON ATLAS" />
+  <meta property="og:description" content="OSINT Framework-style directory with GitHub install commands on click." />
+  <meta property="og:image" content="https://abbieymatthews030-star.github.io/recon-atlas/assets/og.jpg" />
+  <meta property="og:url" content="https://abbieymatthews030-star.github.io/recon-atlas/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="nav" id="nav">
+    <a class="nav-brand" href="index.html">
+      <span class="mark" aria-hidden="true">RA</span>
+      <strong>RECON ATLAS</strong>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle>Menu</button>
+    <nav class="nav-links">
+      <a href="index.html" class="on">Home</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="kit.html">Core kit</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="kicker">Public OSINT website</p>
+      <h1>RECON ATLAS</h1>
+      <p class="lede">A browsable map of reconnaissance, search, and OSINT tools. Press any GitHub node for copy-paste install commands. Unverified and abandoned projects stay on the map.</p>
+      <div class="cta-row">
+        <a class="btn" href="atlas.html">Open the atlas</a>
+        <a class="btn-ghost" href="kit.html">Install the core kit</a>
+      </div>
+    </div>
+    <aside class="hero-panel">
+      <img src="assets/og.jpg" alt="" />
+      <div class="hero-meta">
+        <div><b id="home-tools">—</b><span>tools</span></div>
+        <div><b id="home-cli">—</b><span>installable</span></div>
+        <div><b id="home-cats">—</b><span>categories</span></div>
+        <div><b id="home-unv">—</b><span>unverified</span></div>
+      </div>
+    </aside>
+  </section>
+
+  <div class="home-search">
+    <form action="atlas.html" method="get">
+      <input type="search" name="q" placeholder="Search Sherlock, Amass, emails, domains, dorks…" aria-label="Search the atlas" />
+      <button class="btn" type="submit">Search</button>
+    </form>
+  </div>
+
+  <section class="section">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><b>01 — Search or pick a category</b>Usernames, emails, domains, scan engines, GEOINT, leaks, guides.</div>
+      <div class="step"><b>02 — Press a node</b>A dossier opens with the link, GitHub repo, and install commands.</div>
+      <div class="step"><b>03 — Copy and run locally</b>pipx, go install, git clone, Docker, or apt. Review the repo first.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Browse by category</h2>
+    <div class="cards" id="home-cats-grid"></div>
+  </section>
+
+  <section class="section">
+    <h2>Start here</h2>
+    <div class="cards">
+      <a class="card" href="atlas.html#tool=sherlock"><span class="k">username</span><h3>Sherlock</h3><p>Sweep a handle across 400+ sites.</p></a>
+      <a class="card" href="atlas.html#tool=maigret"><span class="k">username</span><h3>Maigret</h3><p>Deeper username hunt, 3000+ sites.</p></a>
+      <a class="card" href="atlas.html#tool=amass"><span class="k">subdomain</span><h3>OWASP Amass</h3><p>Attack-surface mapping and DNS enum.</p></a>
+      <a class="card" href="atlas.html#tool=spiderfoot"><span class="k">framework</span><h3>SpiderFoot</h3><p>Automated OSINT with a web UI.</p></a>
+      <a class="card" href="atlas.html#tool=theharvester"><span class="k">email</span><h3>theHarvester</h3><p>Emails, hosts, and names from public sources.</p></a>
+      <a class="card" href="atlas.html#tool=shodan"><span class="k">scan engine</span><h3>Shodan</h3><p>Search internet-connected devices.</p></a>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <div>Authorized investigations only. Unverified tools can be stale or mislabeled.</div>
+    <div><a href="about.html">About and sources</a> · <a href="https://github.com/abbieymatthews030-star/recon-atlas">GitHub</a></div>
+  </footer>
+
+  <script src="data/tools.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
