@@ -840,12 +840,13 @@ window.RECON_ATLAS = {
     },
     {
       "id": "usersearch",
-      "name": "UserSearch.org",
+      "name": "UserSearch",
       "cat": "username",
       "type": "web",
       "status": "unverified",
-      "desc": "People/username search engine. Quality and index freshness vary.",
-      "url": "https://usersearch.org"
+      "desc": "Professional username, email and phone research across public and premium data in one platform.",
+      "url": "https://usersearch.com/",
+      "note": "Some username searches need no account. Full access requires an approved professional account (18+); premium data is paid. Quality and index freshness vary."
     },
     {
       "id": "idcrawl",
